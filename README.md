@@ -259,3 +259,7 @@ python -m unittest discover -s tests -v      # 14 项单元测试：参数规范
 - [edge-tts](https://github.com/rany2/edge-tts)：微软 Edge 在线语音合成（含词级时间戳）
 - Python 标准库 `http.server` / `subprocess` / `hashlib` / `json`
 - 演示数据来自 NFT 数字藏品平台演示视频（6 段真实录屏 + 旁白稿 + 片头片尾）
+
+## 9. 许可
+
+MIT License（见 [LICENSE](LICENSE)），欢迎提 Issue / PR，约定见 [CONTRIBUTING.md](CONTRIBUTING.md)。
