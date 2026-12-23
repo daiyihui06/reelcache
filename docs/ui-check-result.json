@@ -1,0 +1,58 @@
+{
+  "errors": [],
+  "checks": {
+    "stages": [
+      "素材分段",
+      "配音合成",
+      "字幕对齐",
+      "单段渲染",
+      "拼接成片"
+    ],
+    "finalTitle": "成片预览",
+    "versionsInSelect": 4,
+    "ttsAudio": {
+      "src": "/files/cache/tts/seg2/d2af975c71bc23e4/voice.mp3?v=9753e4ed8bd4",
+      "duration": 18.072,
+      "readyState": 4,
+      "error": null
+    },
+    "subtitleCues": 5,
+    "clipVideo": {
+      "src": "/files/cache/render_clip/seg2/537042c93ecac40d/clip.mp4?v=cbdd29325c23",
+      "duration": 66.643,
+      "videoWidth": 1920,
+      "videoHeight": 1080,
+      "readyState": 4,
+      "error": null
+    },
+    "versionRows": 4,
+    "versionSummaries": [
+      "参数未变化（上游产物已更新）",
+      "段2 · 单段渲染 · 字幕字号",
+      "段2 · 配音合成 · 旁白文本",
+      "首次生成"
+    ],
+    "finalVideo": {
+      "src": "/files/out/versions/v20261223-210050/final.mp4?v=56bcf1d45922",
+      "duration": 291.164333,
+      "w": 1920,
+      "h": 1080,
+      "readyState": 4
+    },
+    "failJob": {
+      "status": "failed",
+      "error": "裁剪区间无效：起点 20.00s 需小于终点 10.000s（素材总长 32.63s）"
+    },
+    "failureBanner": "运行失败（旧产物未被覆盖，仍可回看） 裁剪区间无效：起点 20.00s 需小于终点 10.000s（素材总长 32.63s）",
+    "failureBadges": [
+      "失败",
+      "产物为上次结果",
+      "key 12bdd615bb"
+    ],
+    "failureOldVideo": 1,
+    "recoverJob": "done",
+    "allDone": true,
+    "latest": "v20261223-210050",
+    "mobileOverflow": 0
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "segment": "seg2",
+  "duration": 18.072,
+  "alignment": "word_boundary",
+  "cueCount": 5,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.055,
+      "text": "创作者在创作者中心铸造藏品，发行量上限十份，",
+      "locked": false
+    },
+    {
+      "start": 4.075,
+      "end": 6.212,
+      "text": "版税零到百分之二十。",
+      "locked": false
+    },
+    {
+      "start": 6.387,
+      "end": 9.818,
+      "text": "铸造后图片和元数据进入 IPFS，",
+      "locked": false
+    },
+    {
+      "start": 9.838,
+      "end": 12.65,
+      "text": "每份在链上生成独立 tokenId。",
+      "locked": false
+    },
+    {
+      "start": 12.812,
+      "end": 17.788,
+      "text": "藏品必须经管理员审核通过才能上架，未审核不可购买。",
+      "locked": false
+    }
+  ]
+}

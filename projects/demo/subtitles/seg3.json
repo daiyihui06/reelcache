@@ -1,0 +1,33 @@
+{
+  "segment": "seg3",
+  "duration": 16.752,
+  "alignment": "word_boundary",
+  "cueCount": 4,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.655,
+      "text": "买家购买时，后端先锁定藏品并冻结货款，再链上转移所有权，",
+      "locked": false
+    },
+    {
+      "start": 5.675,
+      "end": 10.3,
+      "text": "成功后分账：首购创作者百分之九十五，平台百分之五。",
+      "locked": false
+    },
+    {
+      "start": 10.475,
+      "end": 13.805,
+      "text": "订单里可以看到真实的交易哈希和区块号，",
+      "locked": false
+    },
+    {
+      "start": 13.825,
+      "end": 16.463,
+      "text": "详情页持有者随之变更。",
+      "locked": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "segment": "seg6",
+  "duration": 17.76,
+  "alignment": "word_boundary",
+  "cueCount": 5,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.968,
+      "text": "最后是链状态页：四个节点正常共识，区块高度持续增长，",
+      "locked": false
+    },
+    {
+      "start": 4.988,
+      "end": 7.563,
+      "text": "总发行量与平台数据一致。",
+      "locked": false
+    },
+    {
+      "start": 7.738,
+      "end": 11.468,
+      "text": "如果链中断，购买会明确报错、订单冻结，",
+      "locked": false
+    },
+    {
+      "start": 11.488,
+      "end": 15.563,
+      "text": "恢复后自动对账退款或发货，不会钱货两失。",
+      "locked": false
+    },
+    {
+      "start": 15.725,
+      "end": 17.488,
+      "text": "演示完毕，谢谢。",
+      "locked": false
+    }
+  ]
+}

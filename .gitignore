@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.idea/
+.vscode/
+
+# 运行时产物：体积大、可由流水线重新生成，不入库
+projects/*/sources/
+projects/*/assets/
+projects/*/cache/
+projects/*/out/
+projects/*/logs/
+projects/*/jobs/
+build_*.log
+executor-stderr.log

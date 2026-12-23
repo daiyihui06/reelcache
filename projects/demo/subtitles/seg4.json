@@ -1,0 +1,27 @@
+{
+  "segment": "seg4",
+  "duration": 13.32,
+  "alignment": "word_boundary",
+  "cueCount": 3,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.213,
+      "text": "已购藏品可以转赠，也可以挂牌转售。",
+      "locked": false
+    },
+    {
+      "start": 3.387,
+      "end": 8.78,
+      "text": "转售时平台收百分之五手续费，原创作者收版税，卖家得剩余，",
+      "locked": false
+    },
+    {
+      "start": 8.8,
+      "end": 13.038,
+      "text": "三方分账在订单中可查，流转历史完整保留。",
+      "locked": false
+    }
+  ]
+}

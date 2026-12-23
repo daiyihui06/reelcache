@@ -1,0 +1,27 @@
+{
+  "segment": "seg5",
+  "duration": 15.024,
+  "alignment": "word_boundary",
+  "cueCount": 3,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.43,
+      "text": "盲盒奖池由管理员从已审核藏品中组建，",
+      "locked": false
+    },
+    {
+      "start": 3.45,
+      "end": 9.15,
+      "text": "稀有度和剩余数量公开，概率就是剩余占比，用户可以自己核对。",
+      "locked": false
+    },
+    {
+      "start": 9.325,
+      "end": 14.75,
+      "text": "抽取在链上转移成功后才揭晓，抽走不补，抽空自动结束。",
+      "locked": false
+    }
+  ]
+}

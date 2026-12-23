@@ -1,0 +1,222 @@
+{
+  "startedAt": "2026-12-23T13:01:04.056Z",
+  "steps": {
+    "initial": {
+      "statuses": {
+        "ingest:seg1": "done|e1e4c32852",
+        "tts:seg1": "done|8fb1f31cae",
+        "subtitle:seg1": "done|9e356bcc8d",
+        "render_clip:seg1": "done|1c782fb4c4",
+        "ingest:seg2": "done|f90ba3d271",
+        "tts:seg2": "done|d2af975c71",
+        "subtitle:seg2": "done|1cd07d5b6e",
+        "render_clip:seg2": "done|537042c93e",
+        "ingest:seg3": "done|7ce6334065",
+        "tts:seg3": "done|79617f1f70",
+        "subtitle:seg3": "done|7c729f7de2",
+        "render_clip:seg3": "done|ddaad5d08c",
+        "ingest:seg4": "done|4a0e76e8cf",
+        "tts:seg4": "done|a0a8bc1a22",
+        "subtitle:seg4": "done|a8028d4bdf",
+        "render_clip:seg4": "done|9c5eb6ae1c",
+        "ingest:seg5": "done|dc7e53e507",
+        "tts:seg5": "done|6b8638e397",
+        "subtitle:seg5": "done|d689991f04",
+        "render_clip:seg5": "done|0746e0088f",
+        "ingest:seg6": "done|8707b7c49d",
+        "tts:seg6": "done|adaea45923",
+        "subtitle:seg6": "done|7a45e3e51f",
+        "render_clip:seg6": "done|ef28674d18",
+        "assemble:global": "done|5d17b678fe"
+      },
+      "versions": [
+        "v20261223-210050"
+      ],
+      "latest": "v20261223-210050"
+    },
+    "changeNarration_stale": {
+      "tts2": "stale",
+      "sub2": "stale",
+      "render2": "stale",
+      "assemble": "stale",
+      "ingest2": "done",
+      "tts1": "done"
+    },
+    "changeNarration_run": {
+      "job": {
+        "status": "done",
+        "action": "downstream",
+        "stage": "tts",
+        "segment": "seg2",
+        "error": null,
+        "itemsDone": 4,
+        "itemsTotal": 4
+      },
+      "newTtsKey": "5d7b5db476",
+      "newVersion": "v20261223-210119",
+      "duration": 291.164,
+      "summary": [
+        "段2 · 配音合成 · 旁白文本"
+      ],
+      "ingest2UpdatedAtSame": true,
+      "ingest2CacheHit": true,
+      "subtitleLastCue": {
+        "start": 17.962,
+        "end": 19.187,
+        "text": "【验收改动】",
+        "locked": false
+      }
+    },
+    "changeNarration_revert": {
+      "job": "done",
+      "latest": "v20261223-210050",
+      "versions": [
+        "v20261223-210119",
+        "v20261223-210050"
+      ],
+      "duration": 291.164
+    },
+    "changeFontSize_stale": {
+      "ingest2": "done",
+      "tts2": "done",
+      "sub2": "done",
+      "render2": "stale",
+      "render1": "done",
+      "asm": "stale"
+    },
+    "changeFontSize_run": {
+      "job": "done",
+      "fontSize": 56,
+      "version": "v20261223-210132",
+      "summary": [
+        "段2 · 单段渲染 · 字幕字号"
+      ],
+      "duration": 291.164,
+      "render1SameTime": true,
+      "ttsCacheHit": true
+    },
+    "changeFontSize_revert": {
+      "job": "done",
+      "latest": "v20261223-210050",
+      "versions": [
+        "v20261223-210132",
+        "v20261223-210119",
+        "v20261223-210050"
+      ],
+      "fontSize": 46
+    },
+    "subtitleEdit_run": {
+      "version": "v20261223-210144",
+      "summary": [
+        "参数未变化（上游产物已更新）"
+      ],
+      "cue0": {
+        "start": 0,
+        "end": 4.055,
+        "text": "创作者在创作者中心铸造藏品，发行量上限十份，【人工修改】",
+        "locked": true
+      },
+      "lockedCount": 1
+    },
+    "subtitleRealign": {
+      "lockedCount": 1,
+      "cue0Text": "创作者在创作者中心铸造藏品，发行量上限十份，【人工修改】",
+      "job": "done"
+    },
+    "subtitleRestore": {
+      "job": "done",
+      "latest": "v20261223-210050",
+      "versions": [
+        "v20261223-210144",
+        "v20261223-210132",
+        "v20261223-210119",
+        "v20261223-210050"
+      ],
+      "lockedCount": 0
+    },
+    "failure": {
+      "jobStatus": "failed",
+      "cardStatus": "failed",
+      "error": "裁剪区间无效：起点 20.00s 需小于终点 10.000s（素材总长 32.63s）",
+      "outputsStale": true,
+      "oldArtifactUrl": "/files/cache/render_clip/seg6/ef28674d1873d09c/clip.mp4?v=f6123260d8bf",
+      "oldArtifactHttp": 200
+    },
+    "failureRecover": {
+      "job": "done",
+      "status": "done",
+      "outputsStale": false
+    },
+    "versionRestore": {
+      "tried": "v20261223-210144",
+      "backTo": "v20261223-210050",
+      "afterBackStatus": "done",
+      "reasonWhenOld": "见上"
+    }
+  },
+  "errors": [],
+  "final": {
+    "statuses": {
+      "ingest:seg1": "done·hit|e1e4c32852",
+      "tts:seg1": "done·hit|8fb1f31cae",
+      "subtitle:seg1": "done·hit|9e356bcc8d",
+      "render_clip:seg1": "done·hit|1c782fb4c4",
+      "ingest:seg2": "done·hit|f90ba3d271",
+      "tts:seg2": "done·hit|d2af975c71",
+      "subtitle:seg2": "done·hit|1cd07d5b6e",
+      "render_clip:seg2": "done·hit|537042c93e",
+      "ingest:seg3": "done·hit|7ce6334065",
+      "tts:seg3": "done·hit|79617f1f70",
+      "subtitle:seg3": "done·hit|7c729f7de2",
+      "render_clip:seg3": "done·hit|ddaad5d08c",
+      "ingest:seg4": "done·hit|4a0e76e8cf",
+      "tts:seg4": "done·hit|a0a8bc1a22",
+      "subtitle:seg4": "done·hit|a8028d4bdf",
+      "render_clip:seg4": "done·hit|9c5eb6ae1c",
+      "ingest:seg5": "done·hit|dc7e53e507",
+      "tts:seg5": "done·hit|6b8638e397",
+      "subtitle:seg5": "done·hit|d689991f04",
+      "render_clip:seg5": "done·hit|0746e0088f",
+      "ingest:seg6": "done·hit|8707b7c49d",
+      "tts:seg6": "done·hit|adaea45923",
+      "subtitle:seg6": "done·hit|7a45e3e51f",
+      "render_clip:seg6": "done·hit|ef28674d18",
+      "assemble:global": "done·hit|5d17b678fe"
+    },
+    "latest": "v20261223-210050",
+    "versions": [
+      {
+        "id": "v20261223-210144",
+        "duration": 291.164,
+        "summary": [
+          "参数未变化（上游产物已更新）"
+        ]
+      },
+      {
+        "id": "v20261223-210132",
+        "duration": 291.164,
+        "summary": [
+          "段2 · 单段渲染 · 字幕字号"
+        ]
+      },
+      {
+        "id": "v20261223-210119",
+        "duration": 291.164,
+        "summary": [
+          "段2 · 配音合成 · 旁白文本"
+        ]
+      },
+      {
+        "id": "v20261223-210050",
+        "duration": 291.164,
+        "summary": [
+          "首次生成"
+        ]
+      }
+    ],
+    "finalDuration": 291.164,
+    "subtitleCues": 5,
+    "job": "done"
+  },
+  "finishedAt": "2026-12-23T13:01:50.969Z"
+}

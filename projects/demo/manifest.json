@@ -1,0 +1,613 @@
+{
+  "version": 1,
+  "items": {
+    "ingest:seg1": {
+      "key": "e1e4c32852adb514f8f92462bc33c2e066c0046922129e521cb39deaacc52b03",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T20:59:33+08:00",
+      "elapsed": 0.04,
+      "meta": {
+        "source": "sources/seg1.mp4",
+        "duration": 51.933,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 4648340,
+        "hasAudio": false,
+        "sha256": "2cdb89e51743197a0315841e436e56795b10fc48b260b3a19280a6779fc92ea8"
+      },
+      "cacheHit": true
+    },
+    "tts:seg1": {
+      "key": "8fb1f31cae0abe76f2d31c3b898178d4cf2b0abf6ba507e24ca70d5c489caefd",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T20:59:44+08:00",
+      "elapsed": 10.18,
+      "meta": {
+        "duration": 37.212,
+        "elapsedSec": 10.17,
+        "characters": 205,
+        "paragraphs": 2,
+        "wordCount": 83,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg1": {
+      "key": "9e356bcc8d1ca7576e45b5d77747cbe42c220e231aa42097f4ca2352006a0b72",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T20:59:44+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 10,
+        "lockedCount": 0,
+        "duration": 37.212,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg1": {
+      "key": "1c782fb4c47f1bc93a66785200f3a559e4fd972156c130651df352af97b0b8f5",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T20:59:51+08:00",
+      "elapsed": 6.96,
+      "meta": {
+        "sourceDuration": 51.933,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 51.933,
+        "trimmedDuration": 51.933,
+        "speed": 1.0,
+        "factorUsed": 1.0,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 37.212,
+        "voiceEnd": 38.412,
+        "targetDuration": 51.933,
+        "clipDuration": 51.933,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 10,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "ingest:seg2": {
+      "key": "f90ba3d271d6e14dc8aeaa8a4db7ba88820756474bf2c89d686ea17594d0df2e",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T20:59:51+08:00",
+      "elapsed": 0.04,
+      "meta": {
+        "source": "sources/seg2.mp4",
+        "duration": 93.3,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 6647180,
+        "hasAudio": false,
+        "sha256": "3dc776815bd81c9948a9f8f87a1a4cd22c2f188ad61cb0a240d8426269975b9e"
+      },
+      "cacheHit": true
+    },
+    "tts:seg2": {
+      "key": "d2af975c71bc23e455f7c87b439f39cf004dcccd8340bc2c8fb0f50cd93a1b4d",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:01:20+08:00",
+      "elapsed": 0.0,
+      "meta": {
+        "duration": 18.072,
+        "elapsedSec": 4.08,
+        "characters": 92,
+        "paragraphs": 1,
+        "wordCount": 42,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg2": {
+      "key": "1cd07d5b6e3f135ee8ddbfc166acf0b0220f4573554f2ced6515836aa76f3266",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:01:47+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 5,
+        "lockedCount": 0,
+        "duration": 18.072,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg2": {
+      "key": "537042c93ecac40df8d41b651c23915601240f764c337d3513a67d4b060cd23d",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:01:48+08:00",
+      "elapsed": 0.0,
+      "meta": {
+        "sourceDuration": 93.3,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 93.3,
+        "trimmedDuration": 93.3,
+        "speed": 1.4,
+        "factorUsed": 1.4,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 18.072,
+        "voiceEnd": 19.272,
+        "targetDuration": 66.643,
+        "clipDuration": 66.643,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 5,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "ingest:seg3": {
+      "key": "7ce633406548373cc11a8bb89f709f241d63d4394a3fdd7c2c694be9294b9511",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:05+08:00",
+      "elapsed": 0.04,
+      "meta": {
+        "source": "sources/seg3.mp4",
+        "duration": 45.233,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 3498809,
+        "hasAudio": false,
+        "sha256": "1d3fa55aa6c8fd58306e650934839db8242c6c91425f4ba171cb1cd16c8ca5c7"
+      },
+      "cacheHit": true
+    },
+    "tts:seg3": {
+      "key": "79617f1f7033deaa5643a41a121f339961b9a9b8d70c68e544a2b1a6a309df87",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:11+08:00",
+      "elapsed": 5.59,
+      "meta": {
+        "duration": 16.752,
+        "elapsedSec": 5.58,
+        "characters": 83,
+        "paragraphs": 1,
+        "wordCount": 38,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg3": {
+      "key": "7c729f7de2fdb95dc39056ffbeab363b28ca4a979f125777081debda03141e56",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:11+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 4,
+        "lockedCount": 0,
+        "duration": 16.752,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg3": {
+      "key": "ddaad5d08ce7d9e178db2ec540e4f4065cd2cc965bf4b55c865d145852c5173d",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:16+08:00",
+      "elapsed": 5.1,
+      "meta": {
+        "sourceDuration": 45.233,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 45.233,
+        "trimmedDuration": 45.233,
+        "speed": 1.15,
+        "factorUsed": 1.15,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 16.752,
+        "voiceEnd": 17.952,
+        "targetDuration": 39.333,
+        "clipDuration": 39.333,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 4,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "ingest:seg4": {
+      "key": "4a0e76e8cfae1f5b1793a90c90c37510061ae2ef180291fe00ca14558d0f5055",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:16+08:00",
+      "elapsed": 0.04,
+      "meta": {
+        "source": "sources/seg4.mp4",
+        "duration": 69.633,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 5047321,
+        "hasAudio": false,
+        "sha256": "5dea07c79b4aa9cf2a6ea31793a84955d9eda4f7357c5173505cb8518aff76fb"
+      },
+      "cacheHit": true
+    },
+    "tts:seg4": {
+      "key": "a0a8bc1a2250d18b5b75f8f562ebf49c572f5b3736629c1063b6e1909046ffe7",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:20+08:00",
+      "elapsed": 3.96,
+      "meta": {
+        "duration": 13.32,
+        "elapsedSec": 3.95,
+        "characters": 65,
+        "paragraphs": 1,
+        "wordCount": 33,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg4": {
+      "key": "a8028d4bdff4ac1473cdb735c4973c0884c6e2bdacc324482200cbd1a4bcf5f6",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:20+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 3,
+        "lockedCount": 0,
+        "duration": 13.32,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg4": {
+      "key": "9c5eb6ae1c4c2c83d464999311036534710b05decf28daa72cd149e77c3f8fb9",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:27+08:00",
+      "elapsed": 6.91,
+      "meta": {
+        "sourceDuration": 69.633,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 69.633,
+        "trimmedDuration": 69.633,
+        "speed": 1.3,
+        "factorUsed": 1.3,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 13.32,
+        "voiceEnd": 14.52,
+        "targetDuration": 53.564,
+        "clipDuration": 53.567,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 3,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "ingest:seg5": {
+      "key": "dc7e53e507f575d56d81bf8c935c2e6bb1ce470a5be2fc048dffb7619f10408f",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:27+08:00",
+      "elapsed": 0.04,
+      "meta": {
+        "source": "sources/seg5.mp4",
+        "duration": 41.833,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 2925536,
+        "hasAudio": false,
+        "sha256": "0082856152d750d070c2609e974e6948b170ce8cf0fe80abfa9f30effa04e0f3"
+      },
+      "cacheHit": true
+    },
+    "tts:seg5": {
+      "key": "6b8638e397c820ad2163708142d62767d3b5d8e9ed317559d6cb22fe63a4818b",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:32+08:00",
+      "elapsed": 4.47,
+      "meta": {
+        "duration": 15.024,
+        "elapsedSec": 4.47,
+        "characters": 73,
+        "paragraphs": 1,
+        "wordCount": 40,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg5": {
+      "key": "d689991f04f3c430bc591370fba6537221b6e6d9665a74ce196343437c6ab317",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:32+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 3,
+        "lockedCount": 0,
+        "duration": 15.024,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg5": {
+      "key": "0746e0088f554d904064366c24519e3ec655d6a287b1634802d104c7a05bae5b",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:37+08:00",
+      "elapsed": 4.8,
+      "meta": {
+        "sourceDuration": 41.833,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 41.833,
+        "trimmedDuration": 41.833,
+        "speed": 1.1,
+        "factorUsed": 1.1,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 15.024,
+        "voiceEnd": 16.224,
+        "targetDuration": 38.03,
+        "clipDuration": 38.033,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 3,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "ingest:seg6": {
+      "key": "8707b7c49d4da8546351572f9e5d198a649d99ea57126a808227bd842b693e34",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:37+08:00",
+      "elapsed": 0.05,
+      "meta": {
+        "source": "sources/seg6.mp4",
+        "duration": 32.633,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "size": 403538,
+        "hasAudio": false,
+        "sha256": "6e8337c37a7d2fe1efd8c8ee43aa69374b6d2bf9b26a58294330c82aa15d8d1c"
+      },
+      "cacheHit": true
+    },
+    "tts:seg6": {
+      "key": "adaea45923066ec795497b33813bbc561161f2b0ae747bdb432675ab3086a3f6",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:44+08:00",
+      "elapsed": 6.75,
+      "meta": {
+        "duration": 17.76,
+        "elapsedSec": 6.74,
+        "characters": 85,
+        "paragraphs": 1,
+        "wordCount": 42,
+        "voice": "zh-CN-YunyangNeural",
+        "rate": "+0%"
+      },
+      "cacheHit": true
+    },
+    "subtitle:seg6": {
+      "key": "7a45e3e51f84c8e2a366df376b417c47b83dff3b7061209b08f2725ad2743d3c",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:44+08:00",
+      "elapsed": 0.01,
+      "meta": {
+        "cueCount": 5,
+        "lockedCount": 0,
+        "duration": 17.76,
+        "alignment": "word_boundary",
+        "maxChars": 26
+      },
+      "cacheHit": true
+    },
+    "render_clip:seg6": {
+      "key": "ef28674d1873d09cfe7e496f7430e000f4dde140bb9dbc48d8a7a64eca1d8b32",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:02:27+08:00",
+      "elapsed": 0.0,
+      "meta": {
+        "sourceDuration": 32.633,
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "trimStart": 0.0,
+        "trimEnd": 32.633,
+        "trimmedDuration": 32.633,
+        "speed": 1.0,
+        "factorUsed": 1.0,
+        "tpadSeconds": 0.0,
+        "policyUsed": "none",
+        "policyLabel": "无需处理（画面不短于配音）",
+        "voiceDelay": 0.4,
+        "voiceDuration": 17.76,
+        "voiceEnd": 18.96,
+        "targetDuration": 32.633,
+        "clipDuration": 32.633,
+        "outputWidth": 1920,
+        "outputHeight": 1080,
+        "subtitleCount": 5,
+        "fontSize": 46.0,
+        "marginV": 58.0,
+        "warnings": []
+      },
+      "cacheHit": true
+    },
+    "assemble:global": {
+      "key": "5d17b678fedcae0b06a131c2ec8b3e4ef911ab96df6b5cc183ef3a09a077921a",
+      "ok": true,
+      "error": null,
+      "updatedAt": "2026-12-23T21:00:50+08:00",
+      "elapsed": 0.0,
+      "meta": {
+        "duration": 291.164,
+        "width": 1920,
+        "height": 1080,
+        "sizeBytes": 18273848,
+        "outputName": "NFT数字藏品平台演示-成片.mp4",
+        "concatMode": "copy",
+        "segmentOrder": [
+          "seg1",
+          "seg2",
+          "seg3",
+          "seg4",
+          "seg5",
+          "seg6"
+        ],
+        "bgm": false,
+        "loudness": false,
+        "parts": [
+          {
+            "name": "片头",
+            "kind": "image",
+            "duration": 5.0
+          },
+          {
+            "name": "段1 首页+集市+系列详情",
+            "kind": "clip",
+            "duration": 51.933
+          },
+          {
+            "name": "段2 创作者铸造+管理员审核上架",
+            "kind": "clip",
+            "duration": 66.643
+          },
+          {
+            "name": "段3 买家购买+订单+持有者变更",
+            "kind": "clip",
+            "duration": 39.333
+          },
+          {
+            "name": "段4 挂牌/转赠+流转历史",
+            "kind": "clip",
+            "duration": 53.567
+          },
+          {
+            "name": "段5 盲盒抽取+揭晓",
+            "kind": "clip",
+            "duration": 38.033
+          },
+          {
+            "name": "段6 链状态页",
+            "kind": "clip",
+            "duration": 32.633
+          },
+          {
+            "name": "片尾",
+            "kind": "image",
+            "duration": 4.0
+          }
+        ],
+        "versionId": "v20261223-210050",
+        "summary": [
+          "首次生成"
+        ]
+      },
+      "cacheHit": true,
+      "versionId": "v20261223-210050"
+    }
+  },
+  "versions": [
+    {
+      "id": "v20261223-210050",
+      "key": "5d17b678fedcae0b06a131c2ec8b3e4ef911ab96df6b5cc183ef3a09a077921a",
+      "createdAt": "2026-12-23T21:00:50+08:00",
+      "duration": 291.164,
+      "sizeBytes": 18273848,
+      "summary": [
+        "首次生成"
+      ]
+    },
+    {
+      "id": "v20261223-210119",
+      "key": "67d32eec3454bd111cc9d8fc30eb89eaa661fa3dc8539f846653dc7e3835a4dc",
+      "createdAt": "2026-12-23T21:01:19+08:00",
+      "duration": 291.164,
+      "sizeBytes": 18303542,
+      "summary": [
+        "段2 · 配音合成 · 旁白文本"
+      ]
+    },
+    {
+      "id": "v20261223-210132",
+      "key": "705a94756b9e9e1ad033d4b41021798d6dd47575e6cad1bbda871508106a7939",
+      "createdAt": "2026-12-23T21:01:32+08:00",
+      "duration": 291.164,
+      "sizeBytes": 18294164,
+      "summary": [
+        "段2 · 单段渲染 · 字幕字号"
+      ]
+    },
+    {
+      "id": "v20261223-210144",
+      "key": "b6cbee5bbc3c2261e29c2e1e5e1df0ccad2ea060b61fd0b5e788cd62bf7a3209",
+      "createdAt": "2026-12-23T21:01:44+08:00",
+      "duration": 291.164,
+      "sizeBytes": 18276299,
+      "summary": [
+        "参数未变化（上游产物已更新）"
+      ]
+    }
+  ],
+  "latest": "v20261223-210050"
+}

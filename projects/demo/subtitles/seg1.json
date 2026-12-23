@@ -1,0 +1,69 @@
+{
+  "segment": "seg1",
+  "duration": 37.212,
+  "alignment": "word_boundary",
+  "cueCount": 10,
+  "lockedCount": 0,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.862,
+      "text": "大家好，我演示的是 NFT 数字藏品平台。",
+      "locked": false
+    },
+    {
+      "start": 4.025,
+      "end": 8.35,
+      "text": "系统分三种角色：普通用户、创作者和管理员。",
+      "locked": false
+    },
+    {
+      "start": 8.525,
+      "end": 11.917,
+      "text": "藏品图片和元数据存储在 IPFS，",
+      "locked": false
+    },
+    {
+      "start": 11.937,
+      "end": 14.93,
+      "text": "所有权登记在 FISCO BCOS 联盟链，",
+      "locked": false
+    },
+    {
+      "start": 14.95,
+      "end": 19.025,
+      "text": "业务数据在 MySQL，余额为模拟测试币。",
+      "locked": false
+    },
+    {
+      "start": 19.596,
+      "end": 23.571,
+      "text": "这是集市首页，可以按分类、价格浏览系列。",
+      "locked": false
+    },
+    {
+      "start": 23.746,
+      "end": 27.751,
+      "text": "进入详情可以看到每份藏品的 tokenId、合约地址、",
+      "locked": false
+    },
+    {
+      "start": 27.771,
+      "end": 30.801,
+      "text": "IPFS 的 CID 和元数据哈希，",
+      "locked": false
+    },
+    {
+      "start": 30.821,
+      "end": 34.876,
+      "text": "当前持有者是后端实时查询链上 ownerOf 的结果，",
+      "locked": false
+    },
+    {
+      "start": 34.896,
+      "end": 36.933,
+      "text": "不是数据库自说自话。",
+      "locked": false
+    }
+  ]
+}

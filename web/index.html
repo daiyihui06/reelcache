@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reelcache · 可视化剪辑流水线</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M18 20h20a8 8 0 0 1 8 8v16a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8V20z' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M30 28v14l12-7z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar" class="topbar"></header>
+    <div id="final-panel" class="final-panel"></div>
+    <div class="workspace">
+      <aside id="flow" class="flow" aria-label="流水线阶段"></aside>
+      <section id="detail" class="detail"></section>
+    </div>
+    <footer id="footer" class="footer"></footer>
+  </div>
+  <div id="toast-root" class="toast-root"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
