@@ -4,20 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reelcache · 可视化剪辑流水线</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M18 20h20a8 8 0 0 1 8 8v16a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8V20z' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M30 28v14l12-7z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111214'/%3E%3Cpath d='M14 12h26v40H14z' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Cpath d='M24 24v16l13-8z' fill='%23f59e0b'/%3E%3Cpath d='M46 18h6M46 30h6M46 42h6' stroke='%23f59e0b' stroke-width='4'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
   <div id="app">
-    <header id="topbar" class="topbar"></header>
-    <div id="final-panel" class="final-panel"></div>
-    <div class="workspace">
-      <aside id="flow" class="flow" aria-label="流水线阶段"></aside>
-      <section id="detail" class="detail"></section>
+    <header id="topbar"></header>
+
+    <div id="main">
+      <aside id="rail" aria-label="流水线阶段与分段"></aside>
+
+      <section id="monitor-col" aria-label="监视器">
+        <div id="monitor-head"></div>
+        <div id="stage-wrap">
+          <div id="screen">
+            <video id="player" preload="metadata" playsinline></video>
+            <div id="screen-empty"></div>
+            <div id="screen-badge"></div>
+            <div id="cue-overlay"></div>
+          </div>
+        </div>
+        <div id="transport">
+          <div id="scrub" title="点击 / 拖动定位"><div id="scrub-fill"></div><div id="scrub-knob"></div></div>
+          <div id="transport-row">
+            <button class="tbtn" id="btn-prev-frame" title="上一帧 (Shift+←)"></button>
+            <button class="tbtn tbtn-main" id="btn-play" title="播放 / 暂停 (Space)"></button>
+            <button class="tbtn" id="btn-next-frame" title="下一帧 (Shift+→)"></button>
+            <span id="tc" class="mono">00:00.00 / 00:00.00</span>
+            <span class="tsep"></span>
+            <label class="tlabel">倍速
+              <select id="rate-sel" class="tsel">
+                <option value="0.5">0.5×</option>
+                <option value="0.75">0.75×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.25">1.25×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+              </select>
+            </label>
+            <button class="tbtn" id="btn-mute" title="静音 / 取消静音"></button>
+            <button class="tbtn tbtn-wide" id="btn-loop" title="循环当前段 (C)"></button>
+            <span class="tspacer"></span>
+            <span id="transport-hint" class="mono">Space 播放 · ←/→ 1s · Shift+←/→ 逐帧 · [ ] 切段 · C 循环</span>
+            <button class="tbtn" id="btn-full" title="全屏监视器"></button>
+          </div>
+        </div>
+      </section>
+
+      <aside id="inspector" aria-label="检查器"></aside>
     </div>
-    <footer id="footer" class="footer"></footer>
+
+    <section id="timeline" aria-label="时间带"></section>
+
+    <section id="logdrawer">
+      <button id="logbar" type="button"></button>
+      <pre id="item-log"></pre>
+    </section>
   </div>
-  <div id="toast-root" class="toast-root"></div>
+  <div id="toast-root"></div>
   <script src="/static/app.js"></script>
 </body>
 </html>
